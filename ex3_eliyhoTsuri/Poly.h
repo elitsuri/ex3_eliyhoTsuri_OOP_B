@@ -1,5 +1,6 @@
 #pragma once
 #include "CompOperation.h"
+#include <cmath>
 class Poly :public CompOperation
 {
 public:

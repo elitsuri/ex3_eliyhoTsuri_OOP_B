@@ -1,6 +1,6 @@
 // --------------------- Include -----------------------
-#include "Windows.h"
 #include "Calculator.h"
+#include <unistd.h>
 // ---------------------- using ------------------------
 using::std::string;
 using::std::cin;
@@ -14,7 +14,7 @@ int main()
 	Calculator calc;
 	cout << "===========================================================\n";
 	cout << "\nGoodbye :-) \n";
-	Sleep(1500);
+	sleep(2);
 	getchar();
 	return (EXIT_SUCCESS);
 }

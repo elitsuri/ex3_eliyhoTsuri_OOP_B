@@ -1,5 +1,6 @@
 #pragma once
 #include "NoneOperation.h"
+#include <cmath>
 class Ln : public NoneOperation
 {
 public:

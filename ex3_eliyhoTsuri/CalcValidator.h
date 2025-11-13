@@ -1,5 +1,6 @@
 #pragma once
 #include "Validator.h"
+#include <stdexcept>
 class CalcValidator: public Validator
 {
 public:

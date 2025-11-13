@@ -1,5 +1,6 @@
 #pragma once
 #include "NoneOperation.h"
+#include <cmath>
 class Square : public NoneOperation
 {
 public:

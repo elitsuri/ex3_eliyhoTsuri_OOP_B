@@ -6,9 +6,10 @@
 #include <string>
 #include <algorithm>
 #include <sstream>
+#include <climits>
 #include "Function.h"
 #include "Validator.h"
-enum command { simpel, complex, calc, change, read, help, exit_f, error };
+enum command { simpel, complex, calc, change, read_file, help, exit_f, error };
 
 class Calculator
 {
